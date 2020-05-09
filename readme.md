@@ -58,10 +58,6 @@ $ php artisan migrate --seed
 初始的用户角色权限已使用数据迁移生成。
 
 
-#### 5. 配置 hosts 文件
-
-    echo "192.168.10.10   phphub.app" | sudo tee -a /etc/hosts
-
 ### 前端框架安装
 
 1). 安装 node.js
